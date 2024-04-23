@@ -1,3 +1,10 @@
 # Studieteknik
 ### [Se målpind](https://tec.itslearning.com/Planner/Planner.aspx?CourseID=288322)
 ### Markdown: [Tutorial](https://www.markdowntutorial.com/)
+* [Italics and Bolds](https://github.com/NicolasWK05/Markdown/wiki/Italics-and-Bolds)
+* [Blockquotes](https://github.com/NicolasWK05/Markdown/wiki/Blockquotes)
+* [Headers](https://github.com/NicolasWK05/Markdown/wiki/Headers)
+* [Links](https://github.com/NicolasWK05/Markdown/wiki/Links)
+* [Lists](https://github.com/NicolasWK05/Markdown/wiki/Lists)
+* [Paragraphs](https://github.com/NicolasWK05/Markdown/wiki/Paragraphs)
+* [Images](https://github.com/NicolasWK05/Markdown/wiki/Images)
