@@ -1,0 +1,5 @@
+![](https://github.com/NicolasWK05/Markdown/blob/main/images/lists1.PNG?raw=true)
+![](https://github.com/NicolasWK05/Markdown/blob/main/images/lists2.PNG?raw=true)
+![](https://github.com/NicolasWK05/Markdown/blob/main/images/lists3.PNG?raw=true)
+![](https://github.com/NicolasWK05/Markdown/blob/main/images/lists4.PNG?raw=true)
+![](https://github.com/NicolasWK05/Markdown/blob/main/images/lists5.PNG?raw=true)
