@@ -8,3 +8,17 @@
 * [Lists](https://github.com/NicolasWK05/Markdown/wiki/Lists)
 * [Paragraphs](https://github.com/NicolasWK05/Markdown/wiki/Paragraphs)
 * [Images](https://github.com/NicolasWK05/Markdown/wiki/Images)
+
+[My board](https://github.com/users/NicolasWK05/projects/1)
+
+Softwareudviklingsmodeller:
+
+* Øvelse 1
+    * Vandfaldsmodellen
+    * Agile
+    * Agile
+* Øvelse 2
+    * Lean modellen handler om at skære omkostninger på Scrum.
+    * Crystal er en løser metode der sætter medarbejdernes beslutninger først.
+    * Scrum, Kanban, Test Driven Development, Feature Driven Development
+
