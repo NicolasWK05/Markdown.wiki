@@ -22,3 +22,7 @@ Softwareudviklingsmodeller:
     * Crystal er en løser metode der sætter medarbejdernes beslutninger først.
     * Scrum, Kanban, Test Driven Development, Feature Driven Development
 
+
+![](https://github.com/NicolasWK05/Markdown/blob/main/Screenshot%202024-04-26%20at%2010.42.09.png?raw=true)
+![](https://github.com/NicolasWK05/Markdown/blob/main/Screenshot%202024-04-26%20at%2010.42.33.png?raw=true)
+![](https://github.com/NicolasWK05/Markdown/blob/main/Screenshot%202024-04-26%20at%2010.42.57.png?raw=true)
