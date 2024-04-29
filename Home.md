@@ -37,3 +37,7 @@ Brugeren søger efter elev/lærer/fag.
 Programmet spørger backend om data.   
 Backend sender data til program.  
 Programmet viser data til bruger.  
+
+Rapportskrivning
+* [Forside](https://github.com/NicolasWK05/Markdown/wiki/Forside)
+* [Rapport](https://github.com/NicolasWK05/Markdown/wiki/Rapport)
