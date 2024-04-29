@@ -32,5 +32,8 @@ Backlog
 * [Sprint Board](https://github.com/NicolasWK05/Markdown/wiki/Sprint-Board)
 
 User stories
-* Oprettelse af program som kommunikere mellem klient og database.
-* Oprettelse af URL hvor klienten kan hente data.
+* Brugeren åbner program.  
+Brugeren søger efter elev/lærer/fag.  
+Programmet spørger backend om data.   
+Backend sender data til program.  
+Programmet viser data til bruger.  
