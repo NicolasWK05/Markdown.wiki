@@ -26,3 +26,11 @@ Softwareudviklingsmodeller:
 ![](https://github.com/NicolasWK05/Markdown/blob/main/Screenshot%202024-04-26%20at%2010.42.09.png?raw=true)
 ![](https://github.com/NicolasWK05/Markdown/blob/main/Screenshot%202024-04-26%20at%2010.42.33.png?raw=true)
 ![](https://github.com/NicolasWK05/Markdown/blob/main/Screenshot%202024-04-26%20at%2010.42.57.png?raw=true)
+
+Backlog
+* [Product Backlog](https://github.com/NicolasWK05/Markdown/wiki/Product-Backlog)
+* [Sprint Board](https://github.com/NicolasWK05/Markdown/wiki/Sprint-Board)
+
+User stories
+* Oprettelse af program som kommunikere mellem klient og database.
+* Oprettelse af URL hvor klienten kan hente data.
